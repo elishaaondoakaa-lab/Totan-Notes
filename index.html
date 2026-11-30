@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Totan Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+        <header>
+            <h1>Totan <span>Notes.</span></h1>
+            <p>Your thoughts, organized.</p>
+        </header>
+
+        <div class="toolbar">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search your notes..."
+            >
+            <button id="newNoteBtn">+ New Note</button>
+        </div>
+
+        <section class="editor" id="editor">
+            <input
+                type="text"
+                id="noteTitle"
+                placeholder="Note title..."
+            >
+
+            <textarea
+                id="noteContent"
+                placeholder="Write something amazing..."
+            ></textarea>
+
+            <div class="editor-actions">
+                <button id="saveBtn">Save Note</button>
+                <button id="cancelBtn" class="cancel">Cancel</button>
+            </div>
+        </section>
+
+        <h2>My Notes</h2>
+
+        <div id="notesContainer" class="notes-container">
+        </div>
+
+        <footer>
+            <p>Made with care • Totan Notes © 2026</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
