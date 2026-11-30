@@ -1,0 +1,205 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #111111;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.app {
+    max-width: 1000px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+header {
+    margin-bottom: 35px;
+}
+
+header h1 {
+    font-size: 38px;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+header h1 span {
+    color: #ffd500;
+}
+
+header p {
+    color: #999999;
+    margin-top: 8px;
+}
+
+.toolbar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+input, textarea {
+    background: #222222;
+    border: 1px solid #333333;
+    color: white;
+    border-radius: 10px;
+    padding: 15px;
+    font-size: 15px;
+    outline: none;
+    width: 100%;
+}
+
+input:focus, textarea:focus {
+    border-color: #ffd500;
+}
+
+#searchInput {
+    flex: 1;
+}
+
+button {
+    background: #ffd500;
+    color: #111111;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 9px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #eac400;
+    transform: translateY(-2px);
+}
+
+.editor {
+    display: none;
+    background: #1c1c1c;
+    border: 1px solid #333333;
+    padding: 20px;
+    border-radius: 14px;
+    margin-bottom: 30px;
+}
+
+.editor.active {
+    display: block;
+}
+
+.editor input {
+    margin-bottom: 15px;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+textarea {
+    min-height: 180px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.editor-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.cancel {
+    background: #333333;
+    color: white;
+}
+
+h2 {
+    color: #ffd500;
+    margin-bottom: 20px;
+}
+
+.notes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.note {
+    background: #202020;
+    border: 1px solid #333333;
+    border-left: 4px solid #ffd500;
+    padding: 20px;
+    border-radius: 12px;
+    min-height: 160px;
+    display: flex;
+    flex-direction: column;
+}
+
+.note h3 {
+    color: #ffd500;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+.note p {
+    color: #cccccc;
+    font-size: 14px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    flex: 1;
+}
+
+.note small {
+    color: #777777;
+    margin-top: 15px;
+}
+
+.note-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.note-actions button {
+    padding: 8px 12px;
+    font-size: 12px;
+}
+
+.delete-btn {
+    background: #333333;
+    color: #ff6b6b;
+}
+
+.empty {
+    color: #888888;
+    text-align: center;
+    padding: 40px 10px;
+    grid-column: 1 / -1;
+}
+
+footer {
+    text-align: center;
+    color: #666666;
+    font-size: 13px;
+    margin-top: 60px;
+}
+
+@media (max-width: 550px) {
+    .app {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    .toolbar {
+        flex-direction: column;
+    }
+
+    .toolbar button {
+        width: 100%;
+    }
+}
